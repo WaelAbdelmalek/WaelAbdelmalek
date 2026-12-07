@@ -1,4 +1,13 @@
 # Hi, I'm Wael Abdelmalek 👋
+---
+## 👨‍💻 About Me
+
+- 🎓 Computer Science & AI Student.
+- 💻 Frontend Developer focused on React.js.
+- 🌱 Continuously learning and building new projects.
+- 🎯 Interested in creating responsive and user-friendly applications.
+- ⚡ Always looking for opportunities to improve my skills.
+----
 
 ### Frontend Developer | React.js
 
@@ -46,6 +55,5 @@ I enjoy turning ideas into real-world projects and continuously improving my dev
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
----
 
 ⭐ Thanks for visiting my profile!
