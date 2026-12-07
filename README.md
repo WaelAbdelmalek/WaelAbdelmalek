@@ -1,5 +1,13 @@
 # Hi, I'm Wael Abdelmalek 👋
 ---
+
+## 📌 Table of Contents
+
+- [About Me](#-about-me)
+- [Tech Stack](#️-tech-stack)
+- [Currently Working On](#-currently-working-on)
+- [Connect With Me](#-connect-with-me)
+---
 ## 👨‍💻 About Me
 
 - 🎓 Computer Science & AI Student.
@@ -37,12 +45,12 @@ I enjoy turning ideas into real-world projects and continuously improving my dev
 </p>
 ---
 
-### 🚀 Currently Working On
+## 🎯 Currently Working On
 
-- Building projects with React.js.
-- Improving my frontend development skills.
-- Learning better software architecture and clean code practices.
-
+- Building real-world projects using React.js.
+- Improving my JavaScript and React skills.
+- Learning advanced React concepts and best practices.
+- Exploring frontend architecture and clean code.
 ---
 
 ### 📫 Connect With Me
@@ -56,4 +64,8 @@ I enjoy turning ideas into real-world projects and continuously improving my dev
   </a>
 </p>
 
-⭐ Thanks for visiting my profile!
+---
+
+<p align="center">
+  <i>Building, learning, and improving every day.</i>
+</p>
