@@ -34,8 +34,14 @@ I enjoy turning ideas into real-world projects and continuously improving my dev
 
 ### 📫 Connect With Me
 
-- GitHub: [@WaelAbdelmalek](https://github.com/WaelAbdelmalek)
-
+<p align="left">
+  <a href="https://www.linkedin.com/in/wael-abdelmalek-969a2a454/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/WaelAbdelmalek" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 ---
 
 ⭐ Thanks for visiting my profile!
