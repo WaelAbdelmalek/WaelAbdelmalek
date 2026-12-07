@@ -7,9 +7,6 @@ I'm a Frontend Developer passionate about building responsive, interactive, and 
 I enjoy turning ideas into real-world projects and continuously improving my development skills.
 
 ---
-
-### 🛠️ Tech Stack
-
 ### 🛠️ Tech Stack
 
 **Frontend**
